@@ -1,6 +1,7 @@
 export const poems = [ 
     { id: "about-me", 
       title: "Who I Am", 
+      type: "writing",
       date:"2025-07-19",
       content:`I appreciate your interest in coming here.
       \nI am TM. I am an author and a screenwriter. I published two e-books in 2020, and afterwards, life pulled me back into academics again. I am currently pursuing a degree in Computer Science, which, surprisingly, I genuinely enjoy. I currently work as a SecOps Engineer and previously worked as a Java Developer intern at a well-known MNC. Before that, I also worked as an AI Engineer intern and as a curriculum developer.
@@ -18,6 +19,7 @@ export const poems = [
     }, 
     { id:"why", 
       title:"What People Think Of Me",
+      type: "writing",
       date:"2025-07-19", 
       content:`I live in a loving home. Bless my family. I guess it's all in my head when they say all these things. Forget the outside world. Everyone thinks being loud is cool (spoiler : it is not). Everyone thinks being a jerk is cool (spoiler : it is, also, not). Seriously, why do some people behave the way they do? Is it really that bad to be a bit considerate of the people around you? 
       \nNow I preach the stuff I don't practice. "Take deep breaths while you're crying" is what I say, but I find myself gasping for air when I cry. "Don't be so hard on yourself" is what I say, but I beat myself over things that are not supposed to affect you. 
@@ -30,8 +32,452 @@ export const poems = [
       \nI hope you find what you're looking for. I hope you find peace. I hope you find love. I hope you find yourself.` 
     }, 
     {
+      id: "the-long-way-back",
+      title: "The Long Way Back",
+      type: "writing",
+      date: "2026-09-13",
+      content:`It has been a while.
+    
+    I don't really know how to begin writing here again.
+    
+    There are some absences that need explanations, and then there are others that simply happen. You look up one day and realize that months have passed since you last sat down with yourself long enough to write anything that wasn't an assignment, a deadline, a message, a document, or something that needed to be finished.
+    
+    I think I disappeared into my own life for a while.
+    
+    Not completely.
+    
+    I was still here. I was working. Studying. Learning. Building things. Meeting people. Making plans. Making mistakes. Starting things. Finishing things. Getting tired. Getting excited. Getting disappointed. Recovering. Repeating the entire process.
+    
+    Life became very loud.
+    
+    And somewhere in all that noise, writing became quiet.
+    
+    I missed it.
+    
+    I missed the strange intimacy of putting words somewhere and not immediately asking them to accomplish anything.
+    
+    Most of what I have written lately has had a purpose.
+    
+    It needed to explain something.
+    
+    It needed to solve something.
+    
+    It needed to convince someone.
+    
+    It needed to be submitted.
+    
+    It needed to work.
+    
+    This doesn't.
+    
+    I think I need that again.
+    
+    There are years that feel like years while you are living them, and there are years that seem to have happened all at once when you finally look back.
+    
+    The last year feels like the second kind.
+    
+    I have changed in ways that are difficult to describe without making them sound much more dramatic than they felt while they were happening.
+    
+    I simply kept becoming someone else.
+    
+    Slowly.
+    
+    Sometimes unwillingly.
+    
+    Sometimes deliberately.
+    
+    Sometimes because I had no other choice.
+    
+    I learned that growing up is not always a beautiful process.
+    
+    Sometimes it is exciting.
+    
+    Sometimes it is terrifying.
+    
+    Sometimes it is just exhausting.
+    
+    There are things I thought I would have figured out by now. There are things I thought would matter forever that don't anymore. There are things I thought I would never get over that have become strangely distant.
+    
+    There are also things I thought I would never become.
+    
+    And somehow, here I am.
+    
+    I used to think that becoming an adult meant becoming certain.
+    
+    I don't think that anymore.
+    
+    I think adulthood is learning to walk around with uncertainty without allowing it to stop you.
+    
+    You make a decision.
+    
+    You hope.
+    
+    You work.
+    
+    You fail.
+    
+    You try again.
+    
+    You change your mind.
+    
+    You keep going.
+    
+    Eventually, you look behind you and realize that all those tiny decisions became a life.
+    
+    I have spent a lot of time lately thinking about how strange it is to be both proud of yourself and still dissatisfied with where you are.
+    
+    I used to think those feelings couldn't coexist.
+    
+    Now I know they can.
+    
+    I can be proud of what I have accomplished and still want more.
+    
+    I can be grateful for where I am and still want to leave somewhere.
+    
+    I can love parts of my life and know that other parts need to change.
+    
+    I can be tired without being a failure.
+    
+    I can rest without becoming lazy.
+    
+    I can want more without believing that what I have is worthless.
+    
+    Those distinctions took me a surprisingly long time to learn.
+    
+    Some lessons arrived gently.
+    
+    Others did not.
+    
+    There were moments when life was kind enough to teach me something quietly.
+    
+    There were others when it seemed determined to make the lesson impossible to ignore.
+    
+    I have been hurt.
+    
+    I don't particularly want to make a catalogue of how.
+    
+    Some things belong to the people who lived through them, and some things belong only to me.
+    
+    But I think it is fair to say that I have had my share of disappointment.
+    
+    People have left.
+    
+    Things have changed.
+    
+    Some places stopped feeling like they belonged to me.
+    
+    Some dreams became smaller.
+    
+    Others became much larger.
+    
+    There were moments when I questioned my own judgment.
+    
+    There were moments when I questioned my own worth.
+    
+    There were moments when I was so tired that even ordinary things felt impossibly heavy.
+    
+    And there were moments when I wondered whether I could keep doing it.
+    
+    I did.
+    
+    Not gracefully.
+    
+    Not consistently.
+    
+    Not always with optimism.
+    
+    Sometimes I kept going because I was hopeful.
+    
+    Sometimes because I was stubborn.
+    
+    Sometimes because there was simply another morning and I didn't know what else to do with it.
+    
+    I don't think survival always looks heroic.
+    
+    Sometimes it looks like answering an email.
+    
+    Going to class.
+    
+    Showing up to work.
+    
+    Finishing the thing.
+    
+    Taking a shower.
+    
+    Eating something.
+    
+    Sleeping.
+    
+    Trying again tomorrow.
+    
+    Nobody writes poems about most of those things.
+    
+    Maybe they should.
+    
+    Because a life is mostly made of them.
+    
+    The little acts of continuation.
+    
+    The things we do while waiting to feel like ourselves again.
+    
+    I have also learned that not every chapter needs to end dramatically.
+    
+    Some things simply become too small for you.
+    
+    Some versions of yourself become too uncomfortable to inhabit.
+    
+    Some relationships end because they have nowhere left to go.
+    
+    Some ambitions change shape.
+    
+    Some doors close.
+    
+    Others open when you weren't looking.
+    
+    I used to be frightened by that.
+    
+    Now I am beginning to appreciate it.
+    
+    There is something comforting about knowing that I don't have to preserve every version of myself.
+    
+    I am allowed to outgrow her.
+    
+    Even if she was once convinced that she was the final version.
+    
+    Especially then.
+    
+    There is a younger version of me I think about sometimes.
+    
+    She was very earnest.
+    
+    She wanted to do everything.
+    
+    She wanted to be good at everything.
+    
+    She wanted people to be proud of her.
+    
+    She thought that if she worked hard enough, understood enough, gave enough, achieved enough, perhaps life would eventually become quiet.
+    
+    I wish I could tell her that it doesn't quite work that way.
+    
+    But I also don't want to take away what she gave me.
+    
+    She taught me how to care.
+    
+    She taught me how to try.
+    
+    She taught me how to become obsessed with a sentence until it sounded right.
+    
+    She taught me how to love difficult subjects.
+    
+    She taught me how to keep learning.
+    
+    She taught me how to dream embarrassingly large dreams.
+    
+    Most importantly, she taught me how to keep a small amount of hope alive even when there wasn't much evidence supporting it.
+    
+    I owe her something.
+    
+    So I am trying to be kinder to her.
+    
+    I think I have been too harsh with myself for a long time.
+    
+    I treated every mistake as evidence.
+    
+    Every rejection became a verdict.
+    
+    Every bad day became a character flaw.
+    
+    Every period of exhaustion became proof that I wasn't doing enough.
+    
+    It is exhausting to live like that.
+    
+    I don't want to anymore.
+    
+    I don't want to spend the rest of my life trying to prove that I deserve to be here.
+    
+    I want to live.
+    
+    There is a difference.
+    
+    I want to work hard because I love what I do.
+    
+    I want to learn because I am curious.
+    
+    I want to write because words still make something inside me move.
+    
+    I want to build things because I like seeing ideas become real.
+    
+    I want to teach because I like watching someone understand something for the first time.
+    
+    I want to have conversations that go on too long.
+    
+    I want to listen to music without needing a reason.
+    
+    I want to travel somewhere unfamiliar and get slightly lost.
+    
+    I want to have a home that feels like an exhale.
+    
+    There is a particular kind of peace that comes from knowing you can choose.
+    
+    I want choices.
+    
+    I think that is what I have wanted for a very long time.
+    
+    Not perfection.
+    
+    Not even success, exactly.
+    
+    Choice.
+    
+    The ability to say yes because I mean it.
+    
+    The ability to say no without collapsing under the weight of it.
+    
+    The ability to leave when something is hurting me.
+    
+    The ability to stay when something is worth staying for.
+    
+    The ability to decide what my life looks like.
+    
+    I am getting closer.
+    
+    That sentence would have meant something very different to me a year ago.
+    
+    Now it feels almost tangible.
+    
+    I don't have everything I want.
+    
+    I don't even know everything I want.
+    
+    But I can see more of the road now.
+    
+    And perhaps that is enough.
+    
+    There is a strange kind of grief that comes with realizing how much time you spent simply trying to get through things.
+    
+    You look back and wonder what you could have done with all those hours if you hadn't been so tired.
+    
+    I try not to do that too often.
+    
+    The past doesn't owe me a better version of itself.
+    
+    It gave me what it gave me.
+    
+    Some of it was beautiful.
+    
+    Some of it wasn't.
+    
+    Some of it I would happily relive.
+    
+    Some of it I would erase if I could.
+    
+    But all of it brought me here.
+    
+    And here is not such a bad place to be.
+    
+    I am still learning.
+    
+    Still changing.
+    
+    Still making mistakes.
+    
+    Still writing things I will probably dislike six months from now.
+    
+    Still getting irrationally excited about obscure ideas.
+    
+    Still staying awake too late because one sentence refuses to sound right.
+    
+    Still becoming.
+    
+    I think that word is important.
+    
+    Becoming.
+    
+    It leaves room.
+    
+    For failure.
+    
+    For reinvention.
+    
+    For uncertainty.
+    
+    For softness.
+    
+    For ambition.
+    
+    For all the strange contradictions that make a person a person.
+    
+    I used to want to know exactly who I was.
+    
+    Now I think I would rather find out.
+    
+    So this is me, coming back here.
+    
+    Not with a grand announcement.
+    
+    Not with a perfectly organized explanation for where I have been.
+    
+    Just with a few words.
+    
+    A small proof of life.
+    
+    I am still here.
+    
+    I have been through more than I thought I could handle.
+    
+    I have lost things.
+    
+    I have found things.
+    
+    I have become tired.
+    
+    I have become stronger.
+    
+    I have been afraid.
+    
+    I have been hopeful.
+    
+    I have had moments when the future looked impossibly far away.
+    
+    And I have had moments when, suddenly, it looked close enough to touch.
+    
+    I am not going to pretend the difficult years were beautiful.
+    
+    They weren't always.
+    
+    But I can say this:
+    
+    They did not get the final word.
+    
+    I did.
+    
+    And I am still writing.
+    
+    That feels like a good place to begin again.
+    
+    So, hello.
+    
+    It has been a while.
+    
+    I hope you've been well.
+    
+    I think I have, too.
+    
+    In pieces.
+    
+    But enough pieces have finally come back together that I can sit here again and write.
+    
+    And for now,
+    
+    that is enough.
+    
+  `
+    },
+    {
       id:"unsafe",
       title:"I Don't Want To Go Home Yet",
+      type: "writing",
       date:"2026-05-14",
       content:`
 
@@ -227,6 +673,7 @@ Just safe.
     {
       id:"death",
       title:"Death",
+      type: "poetry",
       date:"2026-02-20",
       content:`
 \nShe came on black horses,
@@ -250,6 +697,7 @@ Just safe.
     {
       id:"nostalgia",
       title:"Nostalgia",
+      type: "poetry",
       date:"2026-01-25",
       content:`Nostalgia is not gentle.  
 \nIt arrives uninvited,  
@@ -315,6 +763,7 @@ Just safe.
     {
       id:"relapse",
       title:"Relapse",
+      type: "poetry",
       date:"2026-01-23",
       content:`I clawed my way out
 \nwith bitten nails and rage.
@@ -370,6 +819,7 @@ And never turn when paths come round\n`
     {
       id:'ashrose',
       title:"Hideous beauty",
+      type: "writing",
       date:"2025-11-10",
       content:`There’s a kind of death that doesn’t need blood or silence to exist.\n
 It happens slowly. \n
@@ -414,7 +864,8 @@ The slow, beautiful stillness of ash mystifies me.\n`
     },
     { 
       id:"hair", 
-      title:"Long Long Hair", 
+      title:"Long Long Hair",
+      type: "poetry", 
       date:"2025-07-19",
       content:`When the memory of long, long hair returns, 
       \nthere will be nowhere to find it. 
@@ -438,6 +889,7 @@ The slow, beautiful stillness of ash mystifies me.\n`
     }, 
     { id: "my-eyes-hear", 
       title: "My Eyes Hear", 
+      type: "poetry",
       date:"2025-07-19",
       content:`My eyes hear the sound of your voice, 
       \nA melody that dances through the air, 
@@ -458,6 +910,7 @@ The slow, beautiful stillness of ash mystifies me.\n`
     
     { id:"static", 
       title:"Drowning", 
+      type: "poetry",
       date:"2025-08-22",
       content:`Falling through the static 
       \nHearts are automatic 
@@ -469,6 +922,7 @@ The slow, beautiful stillness of ash mystifies me.\n`
       \nBut I was the only thing that’s real` }, 
     { id:"things-i-see", 
       title:"The Things I See", 
+      type: "poetry",
       date:"2024-05-23",
       content:`The things I see when all of my friends are 
       \nGoing out to play 
@@ -493,6 +947,7 @@ The slow, beautiful stillness of ash mystifies me.\n`
     {
        id:"miss-you-friend", 
        title:"RIP", 
+       type: "poetry",
        date:"2025-07-19",
        content:`Where does my heart go when you die? 
        \nAre you right here? 
@@ -513,6 +968,7 @@ The slow, beautiful stillness of ash mystifies me.\n`
       }, 
       { id:"fade", 
         title:"Fade", 
+        type: "poetry",
         date:"2025-09-01",
         content:`When you say my name 
         \nIt doesn't sound the same 
@@ -532,6 +988,7 @@ The slow, beautiful stillness of ash mystifies me.\n`
       {
         id: "hey-little-girl",
         title: "Little Girl",
+        type: "poetry",
         date:"2025-07-22",
         content: `Hey, little girl  
       \nWhy don't you fall?  
@@ -565,6 +1022,7 @@ The slow, beautiful stillness of ash mystifies me.\n`
     {
       id: "truths",
       title: "Flatline",
+      type: "poetry",
       date:"2025-08-09",
       content: `Calling out truths that I tried to leave behind
       \nI’m gonna break time
@@ -585,6 +1043,7 @@ The slow, beautiful stillness of ash mystifies me.\n`
     {
       id: "whereiendthereshebegan",
       title: "Where I End There She Began",
+      type: "writing",
       date:"2025-09-25",
       content: `I woke up as usual. Or at least, I thought I had. My alarm had already rung hours ago, at 4:15, and yet when I looked at the clock, it read 2:45. The hands moved backwards, tick by tick, as if time itself was rejecting me.
 
@@ -670,6 +1129,7 @@ I looked into the mirror.\n
     {
       id:"compiler crush",
       title:"Dumpstack.log",
+      type: "poetry",
       date:"2025-10-24",
       content:`>>> /sys/logs/dumpstack_2025-10-24_03:17:42.log  
     >>> SYSTEM ALERT: Unexpected emotional surge detected.  
@@ -736,6 +1196,7 @@ I looked into the mirror.\n
     {
       id:"alarm",
       title:"Alarm",
+      type: "writing",
       date:"2025-10-31",
       content:`
       <iframe width='100%' height='166' scrolling='no' frameborder='no' allow='autoplay'
@@ -816,6 +1277,7 @@ And maybe that’s enough. For now.
     {
       id:"renounce",
       title:"Renounce",
+      type: "writing",
       date:"2025-10-12",
       content:`I’ve lived a hundred different lives already.
 Like pieces of old versions of me are scattered somewhere. Girls who trusted too easily, girls who apologized for breathing too loudly, girls who dimmed themselves because the room couldn’t handle the wattage.
