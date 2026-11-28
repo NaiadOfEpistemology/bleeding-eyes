@@ -1392,6 +1392,151 @@ Nobody has to open the door anymore.
 I have my own keys now.
 
 And this time, I am not waiting for anyone to turn them.`
+    },
+    {
+      id:"forthe2pplthatraisedme",
+      title:"For The Two People That Raised Me",
+      type:"writing",
+      date:"2026-11-28",
+      content:`I don't think I say thank you enough.
+
+For the food that appeared on the table,
+for the little things you did without asking,
+for the worries you carried quietly,
+for the sacrifices I may not understand
+until I am much older.
+
+For every time you showed up,
+even when you were tired,
+even when life had asked too much of you,
+even when you had your own battles
+you never spoke about.
+
+I noticed,
+Perhaps not always in the moment,
+perhaps not always with the right words,
+but I did.
+
+And I hope you know
+that some of my happiest memories
+are ordinary ones.
+
+Your voices from your room,
+when we go out for dinner,
+when I call you a cat and bird,
+on a day when nothing particularly special happened
+and yet somehow, everything felt alright.
+
+I will carry those things with me.
+
+But, Mom and Dad,
+there are things I wish you knew too.
+
+Sometimes your words stay with me
+long after you have forgotten saying them.
+Sometimes a passing comment
+becomes something I replay in my head.
+Sometimes I come to you, a little hurt,
+and leave feeling guilty for having felt it at all.
+
+I know you don't always mean to hurt me.
+I know anger can make people forget.
+But I hope you understand that
+not meaning to hurt someone
+doesn't mean they weren't hurt.
+
+There are days I wish you would listen,
+before explaining why I am wrong.
+Days I wish I could tell you something
+without preparing myself for a lecture.
+Days I wish I could make a mistake
+and still feel just as loved afterwards.
+
+I am not asking you to be perfect.
+
+I am not perfect either.
+
+I have been impatient,
+I have spoken when I should have shut up,
+I have gone quiet when I should have spoken.
+I know I have hurt you in ways
+I may not even have realised.
+
+And for those moments,
+I am sorry.
+
+I don't want us keeping score
+of who hurt whom more.
+I don't want old arguments
+painting the walls in this house.
+I don't want us learning to communicate
+through raised voices,
+guilt,
+or days of silence.
+
+I want to learn you too.
+
+I want to understand the things
+you find difficult to say.
+I want to know what worries you,
+what makes you happy,
+what you wish I understood.
+
+And I hope you will try to learn me, too.
+
+Not as the daughter you remember,
+not just the person who is expected
+to have everything figured out.
+
+But as the person I am becoming,
+Someone who gets tired,
+who gets overwhelmed,
+who sometimes needs a little kindness
+without having to explain why.
+
+I want us to laugh more.
+To have conversations that don't turn into me crying.
+To apologise without feeling defeated.
+To say thank you for the little things.
+To remember that we can disagree
+and still be gentle with one another.
+
+I know we cannot undo every difficult day.
+I know love doesn't automatically
+make people understand each other.
+
+But perhaps we can begin somewhere.
+
+A little more patience,
+A little less assumption
+A little more listening,
+A little less hurt disguised as concern.
+
+I want to grow older,
+and have stories to tell you.
+I want to call you with good news,
+and know that we can simply be happy about it.
+I want to come home
+and feel that home is a place
+where all of us can be ourselves.
+
+So, thank you.
+
+For everything you have given me,
+for everything you have done and tried to do,
+for all the love that sometimes arrived
+in ways I understood
+and in ways I didn't.
+
+I love you both.
+
+And I hope you know
+that when I tell you something hurts,
+I am not trying to love you less.
+
+I am trying to find a way
+for us to love each other better.
+`
     }
     
     
