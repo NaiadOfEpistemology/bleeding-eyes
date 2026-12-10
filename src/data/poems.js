@@ -3,19 +3,49 @@ export const poems = [
       title: "Who I Am", 
       type: "writing",
       date:"2025-07-19",
-      content:`I appreciate your interest in coming here.
-      \nI am TM. I am an author and a screenwriter. I published two e-books in 2020, and afterwards, life pulled me back into academics again. I am currently pursuing a degree in Computer Science, which, surprisingly, I genuinely enjoy. I currently work as a SecOps Engineer and previously worked as a Java Developer intern at a well-known MNC. Before that, I also worked as an AI Engineer intern and as a curriculum developer.
-      \nMost people know me through work, deadlines, technical conversations, presentations, and problem-solving. But before all of that, I liked writing. I liked stories. I liked staying awake at unreasonable hours because a sentence finally sounded right in my head. Somewhere along the way, I buried that version of myself under responsibilities, expectations, achievements, and survival. This website is me digging those pieces back up again.
-      \nI write poetry, short stories, blogs, fragments, unfinished thoughts, and things I probably should keep to myself. Some of these writings were found in old notebooks, some at the back of textbooks, the list goes on. None of them were written to impress anyone. They were written because sometimes feelings become too heavy to carry silently.
-      \nI also like to write code. In another life, I think I would have liked becoming a full-time writer. In this one, I ended up becoming both technical and emotional at the same time. I can discuss machine learning, LLMs, cyber security, low-level systems, mathematics, and then disappear for hours thinking about a single sentence I wrote months ago.
-      \nIf I could rate myself on a scale of 1–10, I would probably give myself an 8 on a good day. Not because I think I am extraordinary, but because I know how hard I worked to become someone functional despite everything happening internally.
-      \nThese writings are not perfect. Neither am I. I think that is the point. I have spent too much of my life trying to perform perfection in real life. This is one of the few places where I allow myself to be honest instead.
-      \nOutside of this website, people often see me as composed, capable, intelligent, disciplined... someone who has things under control. And maybe I do, sometimes. But there is also another version of me that exists quietly underneath all of that. Tired. Reflective. Angry sometimes. Hopeful despite everything. Someone trying very hard to become softer without falling apart.
-      \nI am a jack of all trades in the most inconvenient way possible. I like organic chemistry. I like literature. I like obscure technical concepts. I like psychology. I like music that sounds like loneliness. I like silence when it feels safe.
-      \nI do not really use social media except wherever you came from.
-      \nAnd if you know me in real life, I apologize.
-      \nThat is enough about me.
-      \nHave a good day or good night, wherever you are from.`
+      content:`I appreciate your interest in coming here.\nI am TM. An author, screenwriter, engineer, and an enthusiast of far too many things.
+\nI published two e-books in 2020, long before I had any idea what I wanted my life to look like. Afterwards, life pulled me back into academics, and I found myself pursuing a degree in Computer Science. Surprisingly, I genuinely enjoyed it. I currently work as a Post Quantum Cryptography Engineer. Before this, I was interning at MNCs as a Java Dev and an AI Engineer.
+
+\nMy professional journey has been a rather unusual progression through software engineering, artificial intelligence, distributed systems, cybersecurity, and eventually cryptography. I enjoy understanding how systems work, why they fail, and what happens beneath the abstractions we so casually rely on. Most people know me through work and college. Deadlines, technical conversations, presentations, documentation, and problem solving. I am quite comfortable in that world. I like building things, breaking problems into smaller pieces, and occasionally spending an unreasonable amount of time investigating something that could probably have been explained in three sentences.
+
+\nBut before all of that, I liked writing. I liked stories. I liked filling notebooks with things that made sense only to me. I liked staying awake at unreasonable hours because a sentence had finally found its way into the right shape. Somewhere along the way, that version of me became quieter. Responsibilities, expectations, academics, work, and the general business of growing up occupied most of the space. Bleeding Eyes is my attempt at making some of that space again. I write poetry, short stories, essays, blogs, fragments, unfinished thoughts, and things I probably should have kept in the drafts folder. Some of these writings were recovered from old notebooks, the backs of textbooks, forgotten documents, and places I had almost forgotten to look. Others are considerably newer. They are not necessarily written in chronological order, nor do they always represent who I am today. Sometimes they are simply records of who I was when I wrote them. I write because there are things I don't know how to say out loud. Because some feelings become too heavy to carry without giving them somewhere to exist. Because I think there is something comforting about knowing that even the most temporary version of yourself can leave something behind. I also like writing code. In another life, I think I might have liked becoming a full-time writer. In this one, I ended up becoming both technical and emotional at the same time. I can spend an afternoon thinking about cryptography, authentication systems, distributed infrastructure, or machine learning, and then spend the evening agonising over a sentence I wrote three months ago.
+
+\nI find something strangely comforting about both disciplines. In programming, I can spend hours trying to make something behave exactly as intended. In writing, I can spend just as long trying to make something feel exactly as intended. One requires precision, the other interpretation. I have never been particularly good at choosing between them.
+
+
+
+\nOutside of my immediate professional interests, I like mathematics, organic chemistry, literature, psychology, music, and obscure technical concepts that nobody asked me to investigate. I like learning things that have absolutely no business being useful to one another. I like understanding how people think, how machines reason, how languages evolve, and how something as abstract as mathematics can become something tangible.
+
+
+\nI have also spent a considerable amount of time teaching. I enjoy explaining complicated things in ways that make them approachable, whether that involves programming, mathematics, or something else entirely. I think teaching is one of the better ways to discover whether you actually understand something.
+
+
+
+\nOutside of work, I am probably listening to music, reading something I will inevitably overthink, writing something I may never publish, or sitting in silence because it is one of the few things that doesn't demand anything from me.
+
+
+
+\nPeople often describe me as composed, capable, intelligent, and disciplined. I appreciate that. I have worked hard to become someone who can be relied upon. But there is another version of me that exists quietly underneath all of that. Tired. Reflective. Occasionally angry. Sentimental about little things. Someone who remembers conversations long after everyone else has forgotten them. Someone trying very hard to become softer without falling apart.
+
+
+
+\nIf I could rate myself on a scale of one to ten, I would probably give myself an eight on a good day. Not because I think I am extraordinary, but because I know how much work went into becoming someone who can keep going, even when things aren't particularly easy.
+
+
+
+\nThese writings are not perfect. Neither am I. I have spent enough of my life trying to perform perfection everywhere else. This is one of the few places where I allow myself to be honest instead.
+
+
+
+\nI don't really use social media beyond wherever you happened to find this website. I prefer leaving little pieces of myself in words, code, and things I have made.
+
+
+
+\nAnd if you know me in real life, I apologise.
+
+
+
+\nHave a good day, or a good night, wherever you are.`
     }, 
     { id:"why", 
       title:"What People Think Of Me",
