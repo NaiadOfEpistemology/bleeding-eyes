@@ -1537,6 +1537,92 @@ I am not trying to love you less.
 I am trying to find a way
 for us to love each other better.
 `
+    },
+    {
+      id:"2026recap",
+      title:"My 2026",
+      type:"writing",
+      date:"2026-12-25",
+      content:`# 2026 and I
+
+The year is coming to an end, and I decided I should write this. At least try to make it a tradition, because Bleeding Eyes has been around since 2025, and I missed 2025's wrap up note. It's not like I had a particularly eventful year before this, but 2026 brought me gifts and punishments in equal measure. Some were wrapped beautifully. Others came without packaging and hit me directly in the face.
+
+I'm not sure if this will be a long read or a short one. I don't proofread my writing once I'm done with it. I feel like it loses its essence when I start correcting every little imperfection. So, if you're reading this, I can't promise you a particularly organised experience. Consider yourself warned.
+
+2025 left me with a blessing in disguise. I was barely human in November, but by December, I was running at 110 percent. I was working, studying, participating in nationals, and doing all sorts of things that would have exhausted the previous version of me. Stepping into 2026, therefore, felt like a power trip. I genuinely thought I could take on the world. Whether the world had agreed to this arrangement was another matter.
+
+January and February were boring. I had wrapped up my internship and was back to academics. My routine irritated me so much that I decided to revolt. My chosen form of rebellion was refusing to attend classes. Naturally, this did not go particularly well. By the end of each day, I would feel guilty about missing whatever had been taught, and I had no choice but to fill in the gaps myself. I was, and remain, far too proud and vain to ask my classmates for notes.
+
+March was my birthday month. I pretended not to be excited, but I was practically bouncing off the walls. There were some rather lovely things happening, although I can't reveal much about them. Looking back, I find myself a little embarrassed. We also had an event in college where I was the anchor, and my entire class managed to take a class photograph without me in it. That sucked. I told myself I didn't care about them, and then proceeded to gaslight myself into believing that it hadn't bothered me at all. Very mature.
+
+March also brought the Telugu New Year, which meant house cleaning. I was helping my father clear out the attic when we came across things from when I was a wee child. My drawings, strange little greeting cards I had made for my parents, old mark sheets, and all sorts of forgotten possessions. I was apparently a very good kid. Looking at all that evidence made me rather flustered. It was strange meeting a younger version of myself through things my parents had kept.
+
+The month somehow ended with cafe runs and new friendships. Some of those people are irrelevant to my life now, which is a rather efficient way of putting it.
+
+And then came the summer months, April and May.
+
+April began with a trip to my grandmother's place, where I did absolutely nothing except laze around and eat good food. I believe I packed half a year's worth of eating into a few days. It was wonderful while it lasted.
+
+Then the fun ended. A week of April disappeared, and I woke up one morning to realise that my final examinations were approaching. Fortunately, I had it covered. I am a narcissist deserving of the title, after all. I had been attentive throughout the semester, and whatever I learnt on a particular day, I made sure to apply. Exams have never held much power over me.
+
+Most of April was spent cooped up at home, fighting with my mother and occasionally wondering whether I was going insane. There was one thought that kept me awake at night : what if I remained jobless, sitting at home, entirely at the mercy of my parents? I was afraid of what that would do to me. I was afraid that the constant friction would eventually push me somewhere I couldn't come back from. Sorry, Mom and Dad. I love you, but sometimes the two of you really do bring me to the edge of my patience.
+
+And then May arrived with an answer to that question. Two offers.
+
+One was from a product engineering company, and the other was a research position at a premier institute. I picked the one that suited me better and had to lovingly let go of the research opportunity. May 2026 will always hold a special place in my heart because it gave me something I had desperately needed : a way forward. It made me feel useful, capable, and like I was finally contributing to things that existed beyond the walls of my classroom.
+
+I'm not going to talk about my work. This isn't a LinkedIn post.
+
+The rest of May involved driving to the office, getting tanned in the sun, and doing my job. My manager, bless him, was one of my biggest pillars of support. He gave me the opportunity to fuck around and find out, but I made sure I only found out and never fucked up. I learnt an absurd amount of new things, made mistakes, corrected them, and slowly found my footing. For someone who had spent months worrying about being stuck at home, having somewhere to be every morning felt like a small miracle.
+
+June and July had nothing particularly meaningful to offer. They were mostly noise. The same routine, getting stressed out, watching the raindrops against the windows, chatting with my friend, eating new things, and talking to strangers on Discord. I did some rather stupid things because I was tripping. Adrenaline, not drugs. I registered most of them as lessons to learn rather than reasons to beat myself up. I was beginning to understand that not every questionable decision needed to become a lifelong character flaw.
+
+August was a return to the familiar balancing act. Work, college, and everything that insisted on occupying my attention simultaneously. There was always something to finish, something to understand, something waiting for me when I thought I had finally earned a little time to myself. I was also working through my academic commitments to an already overcrowded head.
+
+I don't think August was particularly cinematic. There were no grand revelations or dramatic turning points that I can neatly package into a paragraph. There was just the business of showing up, learning, keeping up, and occasionally wondering how many versions of myself I was expected to maintain at once. Some months don't give you stories, they give you stamina.
+
+September brought a more definite direction to my professional life. My interests in security and cryptography began taking a more specialised shape, and I found myself moving towards a field that I would have found rather intimidating a few years ago : post quantum cryptography.
+
+It is a strange thing to look at your life and realise that the things you once considered distant possibilities have quietly become your everyday vocabulary. There was a time as a child when I was simply trying to understand how computers worked. Now I find myself thinking about the security of systems in a world where the assumptions we have relied on for decades may not remain safe forever. I don't think the younger version of me would have believed this was where she would end up.
+
+October was when things started getting considerably more interesting on the professional front. I found myself getting deeper into my niche, working with concepts that make perfectly intelligent people stare at their screens for hours. I worked on demonstrations, feasibility checks, algorithms, hybrid key exchange, interoperability, and backward compatibility. There is something deeply satisfying about watching two systems negotiate a connection and knowing exactly what is happening underneath. October was one of those months where I kept learning things that made me realise just how much more there was to learn.
+
+I got some very good news at work. It brought tears to my eyes, especially considering how much of April I had spent worrying about the possibility of being stuck at home with no job and no direction. Funny how quickly circumstances can change. I was no longer just trying to get my foot in the door. I was contributing to things, building modules, and being trusted with increasingly substantial work.
+
+November was a month of being seen. New leadership joined the picture, and I found myself having to show the work I had done and explain the modules I had contributed to. I prepared demonstrations, walked through the work, and answered questions about things I had spent time building. It was a nice feeling, having people recognise that I knew what I was doing. I have always enjoyed being given something unfamiliar and being trusted to figure it out. Being able to explain that I had actually done so was even better.
+
+November also reminded me that I needed to be a little more careful with my time, energy, and the people I allowed into it. I reconsidered a few things, learnt a little more about boundaries, and realised that not every interaction needs to become a permanent part of my life. I also found myself picking up new interests and making plans for things I wanted to learn outside work. Somewhere between professional responsibilities and personal ambitions, I was beginning to understand that there was more to a life than being productive.
+
+And then came December.
+
+December has been a little different.&#x20;
+
+For now, there is work to do, things to understand, and quite a bit of growing left.
+
+Looking back, I think 2026 was the year I began occupying my own life a little more deliberately.
+
+I worked. I studied. I earned my first paycheck. I made mistakes, met people, outgrew a few situations, learnt new things, and found myself interested in things I hadn't previously considered. I went from being afraid of what might happen if nothing worked out to having several things worth looking forward to.
+
+It wasn't an exceptionally beautiful year. There were arguments, disappointments, exhaustion, and days I would rather not revisit. Some things didn't work out. Some people didn't stay. Some versions of me had to be left behind, whether I was ready or not.
+
+But I don't want to measure this year only by what hurt.
+
+I want to remember the first time I got paid. The first time someone trusted me with something substantial. The old drawings I found in the attic. The food at my grandmother's house. The ridiculous cafe runs. The music. The new things I learnt. The little moments when I caught myself enjoying a life I had once spent so much time worrying about.
+
+I started 2026 thinking I needed to prove that I could make something of myself. Somewhere along the way, I got tired of proving it. I started doing things because I wanted to know what I was capable of, because I was curious, because I enjoyed them, and because I had finally found a little room to breathe.
+
+I still have a great deal to figure out. I still get angry, overwhelmed, sentimental, and occasionally insufferable. I still overthink things that deserve approximately four seconds of thought. I haven't become a different person. I have simply accumulated more evidence that I can survive being one.
+
+And if 2026 taught me anything, it is this.
+
+**I spent the first part of my life waiting for something to happen to me. This year, I became something that happened.**
+
+I think I'll take that with me.
+
+2027, please be kind. Or at least interesting. I've had enough character development for a while.
+
+Have a good year.
+`
     }
     
     
