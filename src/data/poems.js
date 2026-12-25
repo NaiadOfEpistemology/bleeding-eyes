@@ -1540,10 +1540,10 @@ for us to love each other better.
     },
     {
       id:"2026recap",
-      title:"My 2026",
+      title:"2026 and I",
       type:"writing",
       date:"2026-12-25",
-      content:`# 2026 and I
+      content:`2026 and I
 
 The year is coming to an end, and I decided I should write this. At least try to make it a tradition, because Bleeding Eyes has been around since 2025, and I missed 2025's wrap up note. It's not like I had a particularly eventful year before this, but 2026 brought me gifts and punishments in equal measure. Some were wrapped beautifully. Others came without packaging and hit me directly in the face.
 
@@ -1615,7 +1615,7 @@ I still have a great deal to figure out. I still get angry, overwhelmed, sentime
 
 And if 2026 taught me anything, it is this.
 
-**I spent the first part of my life waiting for something to happen to me. This year, I became something that happened.**
+I spent the first part of my life waiting for something to happen to me. This year, I became something that happened.
 
 I think I'll take that with me.
 
